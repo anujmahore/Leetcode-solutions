@@ -20,8 +20,10 @@ public:
         
         while(temp!=NULL){
             if(temp->val==val){
+                ListNode* del = temp;
                 prev->next = prev->next->next;
                 temp = temp->next;
+                delete del;
                 continue;
             }
             prev = temp;
