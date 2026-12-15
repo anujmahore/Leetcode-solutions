@@ -5,7 +5,7 @@ public:
         vector<vector<int>>v(numCourses);
 
         for(int i=0;i<n;i++){
-            v[prerequisites[i][0]].push_back(prerequisites[i][1]);
+            v[prerequisites[i][1]].push_back(prerequisites[i][0]);
         }
 
         // step 1
