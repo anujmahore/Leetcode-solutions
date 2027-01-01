@@ -3,14 +3,18 @@ public:
     int maxProduct(vector<int>& nums) {
         int n = nums.size();
         int maxP = INT_MIN;
+        int pre = 1,suff = 1;
 
         for(int i=0;i<n;i++){
-            int p = 1;
-            for(int j=i;j<n;j++){
-                p*=nums[j];
-                maxP = max(maxP,p);
-            }
+            if(pre==0) pre = 1;
+            if(suff==0) suff = 1;
+
+            pre*=nums[i];
+            suff*=nums[n-i-1];
+
+            maxP = max(maxP,max(pre,suff));
         }
+
         return maxP;
     }
 };
