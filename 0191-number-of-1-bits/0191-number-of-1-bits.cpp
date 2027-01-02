@@ -8,5 +8,8 @@ public:
             count++;
         }
         return count;
+
+        // TC = O(k)
+        // SC = O(1)
     }
 };
