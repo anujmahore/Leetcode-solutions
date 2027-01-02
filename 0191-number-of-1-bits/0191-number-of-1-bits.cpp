@@ -1,16 +1,12 @@
 class Solution {
 public:
     int hammingWeight(int n) {
-        // Approach 1
+        // Approach 2
         int count = 0;
         while(n>0){
-            int r = n%2;
-            if(r==1) count++;
-            n/=2;
+            n = n & (n-1);
+            count++;
         }
         return count;
-
-        // TC = O(log n)
-        // SC = O(1)
     }
 };
