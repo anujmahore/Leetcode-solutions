@@ -17,5 +17,10 @@ public:
             n = sumDigits(n);
         }
         return n;
+
+        // TC = O(log n)
+        // SC = O(1)
     }
+
+    
 };
